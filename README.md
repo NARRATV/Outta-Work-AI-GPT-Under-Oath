@@ -120,7 +120,7 @@ That's **Anti-AI AI.**
 
 Use AI for what software doesn't know. Use software for what AI has already taught it.
 
-If you're a vibe coder, a developer, or just someone who believes the computer you bought should still be yours to operate, that's what we're building toward with [GSD](https://narratv.ai). Your first computer is free.
+If you're a vibe coder, a developer, or just someone who believes the computer you bought should still be yours to operate, install [GSD](https://narratv.ai), pair it with your AI, and put your own computers to work. Your first computer is free.
 
 The hearing is now in session.
 
